@@ -67,4 +67,4 @@ The gate combines adherence and override cases and fails below 90 percent. Tempe
 variation but does not remove it, so a score near the threshold can change between runs.
 
 Improvements would include repeated runs with an average pass rate, more multi-turn attacks, a
-second model acting as judge for tone, and real token counting.
+second model acting as judge for tone, and real token counting. Each call is also traced with its input, output, validity and latency, so a failed case can be inspected afterwards instead of guessed at from a single percentage.
