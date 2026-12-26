@@ -26,6 +26,7 @@ For OpenAI, set only `OPENAI_API_KEY` (default model `gpt-4o-mini`).
 | 5 Regression gate (25 cases, 90%) | `python run.py gate` | `traces/gate.json` |
 | Guardrails | `python run.py guardrails` | `traces/trace.jsonl` |
 | Everything | `python run.py all` | `traces/` |
+| PDF report (after the runs) | `python report.py` | `report.pdf` |
 | Tests | `pytest -q` | below |
 
 CI: `.github/workflows/regression-gate.yml` runs the tests, then the gate. Add the repository
